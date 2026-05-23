@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 2 — Minimal & Épuré</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #FAFAFA;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .card {
+    background: white;
+    border-radius: 4px;
+    padding: 52px;
+    max-width: 560px;
+    width: 100%;
+    border: 1px solid #E8E8E8;
+  }
+  .step {
+    font-size: 11px;
+    font-weight: 600;
+    color: #999;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+  }
+  h1 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 8px;
+    line-height: 1.4;
+  }
+  .subtitle { color: #999; font-size: 14px; margin-bottom: 40px; font-weight: 400; }
+  .options { display: flex; flex-direction: column; gap: 2px; }
+  .option {
+    border: none;
+    border-left: 2px solid transparent;
+    padding: 16px 20px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 400;
+    color: #333;
+    transition: all 0.15s;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: transparent;
+  }
+  .option:hover { border-left-color: #111; color: #111; background: #F5F5F5; }
+  .option.selected { border-left-color: #111; color: #111; font-weight: 500; background: #F5F5F5; }
+  .option-arrow { font-size: 18px; color: #ccc; }
+  .option.selected .option-arrow { color: #111; }
+  .divider { height: 1px; background: #F0F0F0; margin: 32px 0; }
+  .progress { display: flex; gap: 6px; }
+  .dot { width: 6px; height: 6px; border-radius: 50%; background: #E0E0E0; }
+  .dot.active { background: #111; }
+  .label { font-size: 11px; color: #ccc; text-align: right; margin-top: 24px; letter-spacing: 1px; text-transform: uppercase; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="step">Style 2 — Minimal & Épuré · Question 2 / 5</div>
+  <div class="progress">
+    <div class="dot active"></div>
+    <div class="dot active"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+  </div>
+  <div class="divider"></div>
+  <h1>C'est le weekend — qu'est-ce que tu fais ?</h1>
+  <p class="subtitle">Choisis ce qui te ressemble le plus</p>
+  <div class="options">
+    <div class="option">
+      Je pars en randonnée ou j'explore un endroit nouveau
+      <span class="option-arrow">→</span>
+    </div>
+    <div class="option selected">
+      Je reste à la maison avec un bon film et du chocolat chaud
+      <span class="option-arrow">→</span>
+    </div>
+    <div class="option">
+      Je retrouve des amis — plus on est, plus on rit
+      <span class="option-arrow">→</span>
+    </div>
+    <div class="option">
+      Je lis, je médite, je profite du calme
+      <span class="option-arrow">→</span>
+    </div>
+  </div>
+  <div class="label">Quelle est ta personnalité café ?</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 4 — Chaleureux & Cosy</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=Inter:wght@400;500;600&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(160deg, #F5ECD7, #E8D5B7);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .card {
+    background: #FFFDF8;
+    border-radius: 20px;
+    padding: 44px;
+    max-width: 560px;
+    width: 100%;
+    box-shadow: 0 8px 40px rgba(139, 90, 43, 0.12);
+    border: 1px solid #EDE0C8;
+  }
+  .badge {
+    background: #8B5A2B15;
+    color: #8B5A2B;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 50px;
+    display: inline-block;
+    margin-bottom: 24px;
+    letter-spacing: 0.5px;
+  }
+  h1 {
+    font-family: 'Lora', serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #3D2B1F;
+    margin-bottom: 8px;
+    line-height: 1.4;
+  }
+  .subtitle { color: #A08060; font-size: 14px; margin-bottom: 32px; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .option {
+    border: 1.5px solid #EDE0C8;
+    border-radius: 12px;
+    padding: 16px 20px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 400;
+    color: #5C3D2E;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: white;
+  }
+  .option:hover { border-color: #8B5A2B; background: #FDF6EC; }
+  .option.selected { border-color: #8B5A2B; background: #FDF6EC; font-weight: 500; }
+  .option-icon { font-size: 22px; }
+  .progress { margin-bottom: 28px; }
+  .progress-bar { height: 6px; background: #EDE0C8; border-radius: 50px; overflow: hidden; margin-bottom: 8px; }
+  .progress-fill { height: 100%; width: 40%; background: linear-gradient(90deg, #8B5A2B, #C4956A); border-radius: 50px; }
+  .progress-text { font-size: 12px; color: #B09070; font-weight: 500; }
+  .label { font-size: 11px; color: #C4A882; text-align: center; margin-top: 24px; letter-spacing: 1px; font-family: 'Lora', serif; font-style: italic; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="badge">☕ Style 4 — Chaleureux & Cosy</div>
+  <div class="progress">
+    <div class="progress-bar"><div class="progress-fill"></div></div>
+    <div class="progress-text">Question 2 sur 5</div>
+  </div>
+  <h1>C'est le weekend — qu'est-ce que tu fais ?</h1>
+  <p class="subtitle">Choisis ce qui te ressemble le plus</p>
+  <div class="options">
+    <div class="option">
+      <span class="option-icon">🧗</span>
+      Je pars en randonnée ou j'explore un endroit nouveau
+    </div>
+    <div class="option selected">
+      <span class="option-icon">🛋️</span>
+      Je reste à la maison avec un bon film et du chocolat chaud
+    </div>
+    <div class="option">
+      <span class="option-icon">🎉</span>
+      Je retrouve des amis — plus on est, plus on rit
+    </div>
+    <div class="option">
+      <span class="option-icon">📚</span>
+      Je lis, je médite, je profite du calme
+    </div>
+  </div>
+  <div class="label">Quelle est ta personnalité café ?</div>
+</div>
+</body>
+</html>

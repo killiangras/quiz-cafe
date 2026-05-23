@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 3 — Sombre & Dramatique</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #0A0A0A;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .card {
+    background: #111;
+    border: 1px solid #222;
+    border-radius: 8px;
+    padding: 48px;
+    max-width: 560px;
+    width: 100%;
+  }
+  .badge {
+    font-size: 11px;
+    font-weight: 500;
+    color: #C9A96E;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+    display: block;
+  }
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #F5F5F0;
+    margin-bottom: 8px;
+    line-height: 1.3;
+  }
+  .subtitle { color: #555; font-size: 14px; margin-bottom: 36px; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .option {
+    border: 1px solid #222;
+    border-radius: 6px;
+    padding: 18px 22px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 400;
+    color: #888;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .option:hover { border-color: #C9A96E; color: #F5F5F0; background: #161616; }
+  .option.selected { border-color: #C9A96E; color: #F5F5F0; background: #161616; }
+  .option-num {
+    font-size: 12px;
+    font-weight: 600;
+    color: #C9A96E;
+    min-width: 20px;
+    font-family: 'Playfair Display', serif;
+  }
+  .progress { margin-bottom: 32px; }
+  .progress-bar { height: 1px; background: #222; margin-bottom: 8px; }
+  .progress-fill { height: 100%; width: 40%; background: #C9A96E; }
+  .progress-text { font-size: 11px; color: #444; letter-spacing: 1px; text-transform: uppercase; }
+  .label { font-size: 11px; color: #333; text-align: center; margin-top: 28px; letter-spacing: 2px; text-transform: uppercase; }
+</style>
+</head>
+<body>
+<div class="card">
+  <span class="badge">☕ Style 3 — Sombre & Dramatique</span>
+  <div class="progress">
+    <div class="progress-bar"><div class="progress-fill"></div></div>
+    <div class="progress-text">Question 2 sur 5</div>
+  </div>
+  <h1>C'est le weekend — qu'est-ce que tu fais ?</h1>
+  <p class="subtitle">Choisis ce qui te ressemble le plus</p>
+  <div class="options">
+    <div class="option">
+      <span class="option-num">I</span>
+      Je pars en randonnée ou j'explore un endroit nouveau
+    </div>
+    <div class="option selected">
+      <span class="option-num">II</span>
+      Je reste à la maison avec un bon film et du chocolat chaud
+    </div>
+    <div class="option">
+      <span class="option-num">III</span>
+      Je retrouve des amis — plus on est, plus on rit
+    </div>
+    <div class="option">
+      <span class="option-num">IV</span>
+      Je lis, je médite, je profite du calme
+    </div>
+  </div>
+  <div class="label">Quelle est ta personnalité café ?</div>
+</div>
+</body>
+</html>

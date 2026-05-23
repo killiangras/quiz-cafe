@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 1 — Joyeux & Coloré</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Nunito', sans-serif;
+    background: linear-gradient(135deg, #FF6B6B, #FFE66D, #4ECDC4);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .card {
+    background: white;
+    border-radius: 30px;
+    padding: 40px;
+    max-width: 560px;
+    width: 100%;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+  }
+  .badge {
+    background: linear-gradient(135deg, #FF6B6B, #FFE66D);
+    color: white;
+    font-size: 13px;
+    font-weight: 800;
+    padding: 6px 16px;
+    border-radius: 50px;
+    display: inline-block;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  h1 {
+    font-size: 26px;
+    font-weight: 900;
+    color: #2D2D2D;
+    margin-bottom: 10px;
+    line-height: 1.3;
+  }
+  .emoji { font-size: 36px; margin-bottom: 15px; display: block; }
+  .subtitle { color: #888; font-size: 15px; margin-bottom: 30px; }
+  .options { display: flex; flex-direction: column; gap: 12px; }
+  .option {
+    border: 3px solid #f0f0f0;
+    border-radius: 16px;
+    padding: 16px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 700;
+    color: #2D2D2D;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .option:hover { border-color: #FF6B6B; background: #fff5f5; transform: translateX(4px); }
+  .option.selected { border-color: #FF6B6B; background: linear-gradient(135deg, #FF6B6B15, #FFE66D15); }
+  .option-emoji { font-size: 24px; }
+  .progress { margin-bottom: 25px; }
+  .progress-bar { height: 8px; background: #f0f0f0; border-radius: 50px; overflow: hidden; }
+  .progress-fill { height: 100%; width: 40%; background: linear-gradient(90deg, #FF6B6B, #FFE66D); border-radius: 50px; }
+  .progress-text { font-size: 13px; color: #aaa; font-weight: 700; margin-bottom: 8px; }
+  .label { font-size: 11px; color: #bbb; text-align: center; margin-top: 20px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="badge">☕ Style 1 — Joyeux & Coloré</div>
+  <span class="emoji">🌅</span>
+  <div class="progress">
+    <div class="progress-text">Question 2 sur 5</div>
+    <div class="progress-bar"><div class="progress-fill"></div></div>
+  </div>
+  <h1>C'est le weekend — qu'est-ce que tu fais ?</h1>
+  <p class="subtitle">Choisis ce qui te ressemble le plus</p>
+  <div class="options">
+    <div class="option">
+      <span class="option-emoji">🧗</span>
+      Je pars en randonnée ou j'explore un endroit nouveau
+    </div>
+    <div class="option selected">
+      <span class="option-emoji">🛋️</span>
+      Je reste à la maison avec un bon film et du chocolat chaud
+    </div>
+    <div class="option">
+      <span class="option-emoji">🎉</span>
+      Je retrouve des amis — plus on est, plus on rit
+    </div>
+    <div class="option">
+      <span class="option-emoji">📚</span>
+      Je lis, je médite, je profite du calme
+    </div>
+  </div>
+  <div class="label">Quelle est ta personnalité café ?</div>
+</div>
+</body>
+</html>
